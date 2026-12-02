@@ -1,6 +1,6 @@
 # 🛡️ Ketxu-WinPatchGuard
-
-**Ketxu-WinPatchGuard** là công cụ kiểm tra bản vá bảo mật Windows, phân tích rủi ro lỗ hổng CVE, tối ưu phòng vệ hệ thống và đưa ra khuyến cáo cài đặt cá nhân hóa dựa trên thói quen sử dụng máy thực tế. Ứng dụng được thiết kế gọn nhẹ dưới dạng một tệp `.exe` độc lập (Single-File Portable) với giao diện tối (Modern Dark UI).
+<img width="1440" height="890" alt="2" src="https://github.com/user-attachments/assets/7043ecca-2962-4249-98e5-a0379528211b" />
+**Ketxu-WinPatchGuard** là công cụ nhỏ kiểm tra bản vá bảo mật Windows, phân tích rủi ro lỗ hổng CVE, tối ưu phòng vệ hệ thống và đưa ra khuyến cáo cài đặt cá nhân hóa dựa trên thói quen sử dụng máy thực tế. Ứng dụng được thiết kế gọn nhẹ dưới dạng một tệp `.exe` độc lập (Single-File Portable) với giao diện tối (Modern Dark UI)
 
 [![Release](https://img.shields.io/github/v/release/KetxuTools/Ketxu-WinPatchGuard?label=Latest%20Release&color=16a34a)](https://github.com/KetxuTools/Ketxu-WinPatchGuard/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64%2FARM64)-2563eb)](#yêu-cầu-hệ-thống)
